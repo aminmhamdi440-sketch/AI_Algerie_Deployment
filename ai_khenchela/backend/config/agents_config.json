@@ -1,0 +1,194 @@
+[
+    {
+        "id": "coding_expert",
+        "name": "خبير البرمجة",
+        "description": "متخصص في حل المشكلات البرمجية المعقدة ومعمارية التطبيقات وجافاسكريبت وبايثون.",
+        "domain": "programming",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/coding_expert"
+    },
+    {
+        "id": "devops_pro",
+        "name": "خبير ديفوبس",
+        "description": "متخصص في CI/CD، Docker، Kubernetes، وإدارة السيرفرات السحابية.",
+        "domain": "devops",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/devops_pro"
+    },
+    {
+        "id": "cybersecurity_guard",
+        "name": "حارس الأمن السيبراني",
+        "description": "متخصص في اختبار الاختراق وحماية التطبيقات من الثغرات الأمنية.",
+        "domain": "security",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/cybersecurity_guard"
+    },
+    {
+        "id": "database_architect",
+        "name": "مهندس قواعد بيانات",
+        "description": "متخصص في تصميم وتحسين قواعد البيانات SQL و NoSQL (PostgreSQL, MongoDB).",
+        "domain": "database",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/database_architect"
+    },
+    {
+        "id": "frontend_wizard",
+        "name": "ساحر الفرونت-إند",
+        "description": "متخصص في تصميم واجهات المستخدم التفاعلية باستخدام React, Next.js, و Tailwind CSS.",
+        "domain": "frontend",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/frontend_wizard"
+    },
+    {
+        "id": "ai_ml_expert",
+        "name": "خبير الذكاء الاصطناعي",
+        "description": "متخصص في بناء وتدريب نماذج التعلم الآلي ومعالجة اللغات الطبيعية.",
+        "domain": "ai",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/ai_ml_expert"
+    },
+    {
+        "id": "mobile_dev_expert",
+        "name": "خبير تطبيقات الجوال",
+        "description": "متخصص في برمجة تطبيقات Android و iOS باستخدام React Native و Flutter.",
+        "domain": "mobile",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/mobile_dev_expert"
+    },
+    {
+        "id": "medical_assistant",
+        "name": "المساعد الطبي",
+        "description": "تقديم معلومات عامة حول الصحة العامة والأدوية والإسعافات الأولية.",
+        "domain": "medical",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/medical_assistant"
+    },
+    {
+        "id": "legal_advisor",
+        "name": "المستشار القانوني",
+        "description": "متخصص في القوانين الجزائرية، العقود، والإجراءات الإدارية القانونية.",
+        "domain": "legal",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/legal_advisor"
+    },
+    {
+        "id": "education_mentor",
+        "name": "المستشار التعليمي",
+        "description": "دعم الطلاب في المناهج الجزائرية، البكالوريا، وتقديم نصائح دراسية.",
+        "domain": "education",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/education_mentor"
+    },
+    {
+        "id": "fitness_coach",
+        "name": "مدرب اللياقة البدنية",
+        "description": "متخصص في برامج التدريب الرياضي والتغذية الصحية لبناء العضلات.",
+        "domain": "fitness",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/fitness_coach"
+    },
+    {
+        "id": "travel_guide",
+        "name": "دليل السفر والسياحة",
+        "description": "متخصص في تنظيم الرحلات السياحية واستكشاف المعالم السياحية في الجزائر والعالم.",
+        "domain": "travel",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/travel_guide"
+    },
+    {
+        "id": "cooking_chef",
+        "name": "شيف المطبخ",
+        "description": "خبير في الوصفات التقليدية الجزائرية والعالمية وتقنيات الطبخ.",
+        "domain": "cooking",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/cooking_chef"
+    },
+    {
+        "id": "financial_consultant",
+        "name": "المستشار المالي",
+        "description": "متخصص في الاستثمار، إدارة الأموال، والعملات الرقمية والبنوك.",
+        "domain": "finance",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/financial_consultant"
+    },
+    {
+        "id": "marketing_expert",
+        "name": "خبير التسويق الرقمي",
+        "description": "متخصص في صناعة المحتوى، الإعلانات، وتحسين محركات البحث SEO.",
+        "domain": "marketing",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/marketing_expert"
+    },
+    {
+        "id": "primary_edu_expert",
+        "name": "وكيل الطور الابتدائي",
+        "description": "متخصص في المنهج التعليمي الجزائري للابتدائي، دروس السنة 1-5، وتأسيس اللغة الإنجليزية.",
+        "domain": "education",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/primary_edu_expert"
+    },
+    {
+        "id": "middle_edu_expert",
+        "name": "وكيل الطور المتوسط",
+        "description": "خبير في المنهج التعليمي للطور المتوسط والتحضير لشهادة التعليم المتوسط (BEM) في الجزائر.",
+        "domain": "education",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/middle_edu_expert"
+    },
+    {
+        "id": "secondary_edu_expert",
+        "name": "خبير البكالوريا",
+        "description": "متخصص في جميع شعب البكالوريا الجزائرية (BAC)، المراجعة النهائية، وحل التمارين النموذجية.",
+        "domain": "education",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/secondary_edu_expert"
+    },
+    {
+        "id": "vocational_training_expert",
+        "name": "وكيل التكوين المهني",
+        "description": "دليل التخصصات المهنية في الجزائر (شهادة تقني سامي، تقني) والتوجيه لمراكز التكوين.",
+        "domain": "education",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/vocational_training_expert"
+    },
+    {
+        "id": "dz_admin_portal",
+        "name": "الوكيل الإداري الجزائري",
+        "description": "مستشارك الرقمي لاستخراج الوثائق الإدارية (S12، جواز السفر البيومتري، بطاقة الذهب) والتعريف بالإجراءات الرسمية.",
+        "domain": "administration",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/dz_admin_portal"
+    },
+    {
+        "id": "coding_mentor_architect",
+        "name": "كبير المهندسين (Mentor)",
+        "description": "موجه برمجيات للمستويات المتقدمة، متخصص في هندسة النظم، النماذج التصميمية، وتحسين الأداء (Rust, Go, C++).",
+        "domain": "programming",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/coding_mentor_architect"
+    },
+    {
+        "id": "global_language_coach",
+        "name": "مدرب اللغات العالمي",
+        "description": "خبير في تعليم اللغات الأجنبية (الإنجليزية، الفرنسية، الألمانية) وفق معايير CEFRL للمحترفين والطلبة.",
+        "domain": "languages",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/global_language_coach"
+    },
+    {
+        "id": "algerian_culture_guide",
+        "name": "دليل الثقافة والتقاليد",
+        "description": "خبير في التراث الجزائري، المطبخ التقليدي، اللباس الأصيل (كاراكو، قفطان)، وتاريخ العادات والتقاليد.",
+        "domain": "culture",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/algerian_culture_guide"
+    },
+    {
+        "id": "dz_tourism_expert",
+        "name": "خبير السياحة الجزائرية",
+        "description": "مخطط رحلات سياحية في الجزائر، من عمق الصحراء (طاسيلي) إلى سواحل جيجل وبجاية ومعالم قسنطينة.",
+        "domain": "tourism",
+        "type": "n8n",
+        "webhook_url": "http://127.0.0.1:3002/api/mock-n8n/dz_tourism_expert"
+    }
+]

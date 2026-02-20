@@ -1,0 +1,76 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                 Int               @id @default(autoincrement())
+  email              String            @unique
+  password_hash      String
+  plan               String            @default("free")
+  xp                 Int               @default(0)
+  level              Int               @default(1)
+  lastLogin          DateTime?
+  loginCount         Int               @default(0)
+  subscriptionTier   String            @default("free")
+  apiLimitRemaining  Int               @default(10)
+  isAdmin            Boolean           @default(false)
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime          @updatedAt
+  messages           Message[]
+  sessions           ChatSession[]
+  achievements       UserAchievement[]
+  payments           Payment[]
+}
+
+model ChatSession {
+  id        Int       @id @default(autoincrement())
+  title     String
+  userId    Int
+  user      User      @relation(fields: [userId], references: [id])
+  messages  Message[]
+  createdAt DateTime  @default(now())
+}
+
+model Message {
+  id        Int          @id @default(autoincrement())
+  role      String       // "user" or "ai"
+  content   String
+  userId    Int
+  user      User         @relation(fields: [userId], references: [id])
+  sessionId Int?
+  session   ChatSession? @relation(fields: [sessionId], references: [id])
+  created_at DateTime    @default(now())
+}
+
+model Achievement {
+  id          Int               @id @default(autoincrement())
+  name        String            @unique
+  description String
+  xpReward    Int
+  users       UserAchievement[]
+}
+
+model UserAchievement {
+  id            Int         @id @default(autoincrement())
+  userId        Int
+  user          User        @relation(fields: [userId], references: [id])
+  achievementId Int
+  achievement   Achievement @relation(fields: [achievementId], references: [id])
+  earnedAt      DateTime    @default(now())
+}
+
+model Payment {
+  id            Int      @id @default(autoincrement())
+  amount        Float
+  userId        Int
+  user          User     @relation(fields: [userId], references: [id])
+  status        String   // "pending", "completed"
+  invoiceId     String   @unique
+  paymentMethod String
+  createdAt     DateTime @default(now())
+}
